@@ -1,0 +1,9 @@
+[package]
+name = "image_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = { version = "...", features = ["webp"] }
+clap = { version = "...", features = ["derive"] }
+anyhow = "..."
