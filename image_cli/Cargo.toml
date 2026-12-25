@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-image = { version = "...", features = ["webp"] }
-clap = { version = "...", features = ["derive"] }
-anyhow = "..."
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+image = { version = "0.25.10", features = ["webp"] }
+webp = "0.3.1"

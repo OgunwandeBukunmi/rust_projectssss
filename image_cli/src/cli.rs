@@ -3,7 +3,6 @@ use clap::{Parser, Subcommand};
 #[derive(Parser)]
 #[command(name = "pixlr")]
 #[command(about = "A simple image processing CLI")]
-
 pub struct Cli {
     #[command(subcommand)]
     pub command: Commands,
@@ -30,4 +29,9 @@ pub enum Commands {
         #[arg(long, default_value_t = 80)]
         quality: u8,
     },
+
+    Info {
+        input : String,
+    }
 }
+
